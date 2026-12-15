@@ -50,18 +50,6 @@
 
 <br/>
 
-<!-- 📈 GitHub Stats Section -->
-<div align="center">
-  <h3>📈 GitHub Stats & Metrics</h3>
-  <p>
-   <img src="https://ghstats.dev/api/langs?username=kasunicts48&hide_border=true&hide_title=true&max_langs=12&layout=donut" alt="Top Languages" />
-  </p>
-  <p>
-   <img src="https://ghstats.dev/api/card?username=kasunicts48&hide_border=true&hide_title=true&size=compact" alt="GitHub Stats Card" />
-  </p>
-</div>
-<br/>
-
 <!-- 📸 Beyond Code -->
 <div align="center">
   <h3>📸 Beyond Code</h3>
