@@ -1,6 +1,6 @@
 <!-- 🔥 Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30&height=180&section=header&text=Kasun%20Dananjaya&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn&fontAlign=50&desc=Full-Stack%20Software%20Engineer%20&%20Freelance%20Developer&descSize=16&descAlignY=62&descAlign=50" width="100%"/>
+  <img src="./Anime%20Swagger%20Gesture%20Loop.gif" alt="Anime Swagger Gesture Loop" width="800" />
 </p>
 
 <!-- 👋 About Me Greeting -->
