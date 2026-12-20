@@ -1,8 +1,7 @@
 <!-- 🔥 Header Banner -->
 <p align="center">
-  <img src="./Anime%20Swagger%20Gesture%20Loop.gif" alt="Anime Swagger Gesture Loop" width="260" style="border-radius: 32px;" />
+  <img src="./Confident%20Suit%20Emojis%20Animation%20Sheet.gif" alt="Confident Suit Emojis Animation Sheet" width="260" />
 </p>
-
 <!-- 👋 About Me Greeting -->
 <h2 align="center">
   Hi there! I'm Kasun Dananjaya Weerasooriya <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
