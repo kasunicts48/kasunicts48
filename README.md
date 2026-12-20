@@ -1,6 +1,6 @@
 <!-- 🔥 Header Banner -->
 <p align="center">
-  <img src="./Man%20Typing%20on%20a%20Blue%20Beanbag.gif" alt="Confident Suit Emojis Animation Sheet" width="260"  />
+  <img src="./Smiling%20Laptop%20Bean%20Bag%20Loop.gif" alt="Confident Suit Emojis Animation Sheet" width="260"  />
 </p>
 <!-- 👋 About Me Greeting -->
 <h2 align="center">
