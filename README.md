@@ -1,6 +1,6 @@
 <!-- 🔥 Header Banner -->
 <p align="center">
-  <img src="./Anime%20Swagger%20Gesture%20Loop.gif" alt="Anime Swagger Gesture Loop" width="260" />
+  <img src="./Anime%20Swagger%20Gesture%20Loop.gif" alt="Anime Swagger Gesture Loop" width="800" style="border-radius: 32px;" />
 </p>
 
 <!-- 👋 About Me Greeting -->
